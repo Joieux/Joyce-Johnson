@@ -1,12 +1,328 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Joyce Johnson</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joyce Johnson | AI Governance Portfolio</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    header {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bold;
+      color: #ffffff;
+      font-size: 18px;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 80px 24px 60px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      line-height: 1.1;
+      margin: 0 0 20px;
+      color: #ffffff;
+    }
+
+    .hero p {
+      max-width: 720px;
+      font-size: 20px;
+      color: #cbd5e1;
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 10px;
+      background: #38bdf8;
+      color: #020617;
+      text-decoration: none;
+      font-weight: bold;
+      margin-right: 12px;
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: #e5e7eb;
+      border: 1px solid #334155;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+
+    h2 {
+      font-size: 30px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .section-intro {
+      max-width: 720px;
+      color: #cbd5e1;
+      margin-bottom: 28px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 22px;
+    }
+
+    .project-card {
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 20px;
+      padding: 24px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: #38bdf8;
+    }
+
+    .project-card h3 {
+      color: #ffffff;
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+
+    .project-card p {
+      color: #cbd5e1;
+      margin-bottom: 18px;
+    }
+
+    .tags {
+      margin-bottom: 20px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: #1e293b;
+      color: #bae6fd;
+      margin-right: 6px;
+      margin-bottom: 6px;
+    }
+
+    .project-card a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .focus-card {
+      background: #020617;
+      border: 1px solid #1f2937;
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .focus-card h3 {
+      margin-top: 0;
+      color: #ffffff;
+    }
+
+    .focus-card p {
+      color: #cbd5e1;
+    }
+
+    footer {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 24px 70px;
+      color: #94a3b8;
+      border-top: 1px solid #1f2937;
+    }
+
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        display: block;
+      }
+
+      nav {
+        margin-top: 12px;
+      }
+
+      nav a {
+        margin-left: 0;
+        margin-right: 14px;
+      }
+
+      .hero h1 {
+        font-size: 38px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>Joyce Johnson</h1>
-  <p>Welcome to my portfolio.</p>
+  <header>
+    <div class="logo">Joyce Johnson</div>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#focus">Focus Areas</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>AI Governance, Cybersecurity, and Responsible Technology Portfolio</h1>
+      <p>
+        I build practical projects that connect AI governance, risk management,
+        cybersecurity, and data driven decision making.
+      </p>
+      <a class="button" href="#projects">View Projects</a>
+      <a class="button secondary" href="#contact">Contact</a>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <p class="section-intro">
+        These projects highlight my work across AI systems, governance workflows,
+        risk analysis, cybersecurity, and applied data platforms.
+      </p>
+
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>Project AETHER</h3>
+          <p>
+            A technical portfolio project focused on AI systems, security thinking,
+            and applied experimentation with emerging technology workflows.
+          </p>
+          <div class="tags">
+            <span class="tag">AI Systems</span>
+            <span class="tag">Security</span>
+            <span class="tag">Research</span>
+          </div>
+          <a href="https://github.com/YOUR-USERNAME/PROJECT-REPO">View Repository</a>
+        </div>
+
+        <div class="project-card">
+          <h3>AI Governance Workbench</h3>
+          <p>
+            A governance focused project designed to organize AI risk, controls,
+            policy requirements, and responsible AI documentation in one place.
+          </p>
+          <div class="tags">
+            <span class="tag">AI Governance</span>
+            <span class="tag">Risk</span>
+            <span class="tag">Compliance</span>
+          </div>
+          <a href="https://github.com/YOUR-USERNAME/PROJECT-REPO">View Repository</a>
+        </div>
+
+        <div class="project-card">
+          <h3>GRC Clinical Data Platform</h3>
+          <p>
+            A project exploring how governance, risk, and compliance practices
+            can support clinical data protection, security review, and responsible data use.
+          </p>
+          <div class="tags">
+            <span class="tag">GRC</span>
+            <span class="tag">Clinical Data</span>
+            <span class="tag">Security</span>
+          </div>
+          <a href="https://github.com/YOUR-USERNAME/PROJECT-REPO">View Repository</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="focus">
+      <h2>Focus Areas</h2>
+      <p class="section-intro">
+        My work sits at the intersection of technical systems, governance,
+        security, and practical implementation.
+      </p>
+
+      <div class="focus-grid">
+        <div class="focus-card">
+          <h3>AI Governance</h3>
+          <p>
+            Model oversight, risk documentation, policy mapping, and responsible AI workflows.
+          </p>
+        </div>
+
+        <div class="focus-card">
+          <h3>Cybersecurity</h3>
+          <p>
+            Security controls, threat awareness, application security, and cloud security practices.
+          </p>
+        </div>
+
+        <div class="focus-card">
+          <h3>GRC</h3>
+          <p>
+            Governance, risk, compliance, audit readiness, and control based thinking.
+          </p>
+        </div>
+
+        <div class="focus-card">
+          <h3>Data Protection</h3>
+          <p>
+            Responsible data use, privacy awareness, clinical data risk, and secure workflows.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>
+      Portfolio maintained by Joyce Johnson. Add your preferred contact link here.
+    </p>
+  </footer>
 </body>
 </html>
